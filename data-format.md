@@ -209,3 +209,24 @@ type : object
       * ##### finishTIme
         type : string  
         0:00の形（24時制）で
+* ## settings
+  type : object
+  * ### tableSchedule
+    type : object  
+    key : startDate
+    * #### startDate
+      type : string  
+      「YYYY-MM-DD」の形式  
+      変更が適用される最初の日
+    * #### beforeScheduleType
+      type : string  
+      変更するscheduleType
+    * #### afterScheduleType
+      type : string  
+      beforeScheduleTypeの、変更後の名称
+  * ### scheduleTypeOrder
+    type : string[]  
+    scheduleTypeの表示順。ここに記載がないscheduleTypeは非表示となる。
+  * ### timeTypeOrder
+    type : string[]  
+    timeTypeの表示順。（ここに記載がないtimeTypeは非表示となる。）
