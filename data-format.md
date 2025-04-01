@@ -218,12 +218,15 @@ type : object
       type : string  
       「YYYY-MM-DD」の形式  
       変更が適用される最初の日
-    * #### beforeScheduleType
-      type : string  
-      変更するscheduleType
-    * #### afterScheduleType
-      type : string  
-      beforeScheduleTypeの、変更後の名称
+    * #### schedules
+      type : object  
+      key : afterScheduleType
+      * ##### beforeScheduleType
+        type : string  
+        変更するscheduleType
+      * ##### afterScheduleType
+        type : string  
+        beforeScheduleTypeの、変更後の名称
   * ### scheduleTypeOrder
     type : string[]  
     scheduleTypeの表示順。ここに記載がないscheduleTypeは非表示となる。
