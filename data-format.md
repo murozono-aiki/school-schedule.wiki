@@ -64,7 +64,8 @@ type : object
         type : string  
         0:00の形（24時制）で
 * ## contents
-  type : object[]
+  type : object[]  
+  scopeTypeからsubjectまでの全ての値が重複したobjectが存在してはならない
   * ### key
     type : number  
     インデックス
@@ -182,7 +183,8 @@ type : object
       * ##### subject
         type : string[]  
         授業名  
-        （隔週の授業や、選択教科により変化するものは、複数登録）
+        （隔週の授業や、選択教科により変化するものは、複数登録）  
+        （要素数が0の可能性もある）
       * ##### userSetting
         type : object  
         key : userId
