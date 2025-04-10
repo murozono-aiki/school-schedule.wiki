@@ -11,7 +11,7 @@ type : object
     type : object  
     この予定に関する情報が影響を及ぼす範囲を指定する
     * #### scopeType
-      type : string  
+      type : "whole" | "general" | "class" | "user"  
       whole、general、class、userの４種類の値をとる  
       wholeは、学校全体  
       generalは、学年ごとの全体  
@@ -73,7 +73,7 @@ type : object
     type : object  
     この予定に関する情報が影響を及ぼす範囲を指定する
     * #### scopeType
-      type : string  
+      type : "whole" | "general" | "class" | "user"  
       whole、general、class、userの４種類の値をとる  
       wholeは、学校全体  
       generalは、学年ごとの全体  
@@ -86,7 +86,7 @@ type : object
       scopeTypeの値がclassの場合は、stringをとり、クラス名を表す  
       scopeTypeの値がuserの場合は、stringをとり、userIdを用いて誰の予定か示す
   * ### contentType
-    type : string（“date” | “times”）  
+    type : "date" | "times"  
     dateの場合、特定の日付で指定  
     timesの場合、何回後の授業かを指定（「その他」の授業はカウントしない）（scopeTypeがclass、userの場合のみ）
   * ### date
@@ -113,13 +113,13 @@ type : object
     type : string  
     該当する教科  
     periodが0の場合は、undefinedでもよい
-  * ### homework
-    type : string[]  
-    宿題
   * ### submit
     type : string[]  
     提出物  
-    提出ありの宿題はhomeworkとsubmitの両方に追加
+    提出ありの宿題はsubmitに追加
+  * ### homework
+    type : string[]  
+    宿題
   * ### bring
     type : string[]  
     持ち物
