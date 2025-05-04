@@ -30,7 +30,7 @@ type : object
   * ### scheduleType
     type : string | "[not inherit]"  
     時間割のタイプ（A月 など）  
-    [not inherit]は時間割を上位の範囲から継承しない（他の方法で設定した時間割を含む）
+    [not inherit]は時間割を上位のscopeから継承しない（他の方法で設定した時間割を含む）
   * ### timeType
     type : string  
     時刻のタイプ
@@ -53,8 +53,9 @@ type : object
       type : number  
       何時限目か、contentsでのインデックスと同じ
     * #### subject
-      type : string[]
-      教科名（選択の教科などは、複数入力）
+      type : string[]  
+      教科名（選択の教科などは、複数入力）  
+      [delete]は継承された教科を全て削除（継承された教科には、同じscopeのscheduleTypeやperiodScheduleTypeによる教科も含む）
     * #### time
       type : object
       * ##### startTime
