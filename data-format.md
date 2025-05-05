@@ -160,9 +160,9 @@ type : object
     * #### notSelect
       type : string[]  
       選択していない授業
-    * #### lastAccess
-      type : string  
-      最後にアクセスがあった時間（yyyy-MM-ddTHH:mm:ssの形式)
+  * ### lastAccess
+    type : string  
+    最後にアクセスがあった時間（yyyy-MM-ddTHH:mm:ssの形式)
 * ## classes
   type : object  
   key : name
