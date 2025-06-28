@@ -236,3 +236,7 @@ type : object
   * ### timeTypeOrder
     type : string[]  
     timeTypeの表示順。（ここに記載がないtimeTypeは非表示となる。）
+  * ### timesStartDate
+    type : string  
+    「YYYY-MM-DD」の形式  
+    contentTypeがtimesの予定の回数カウントの開始日。（データの更新日。）
